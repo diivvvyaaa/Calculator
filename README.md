@@ -29,34 +29,6 @@ A beautifully designed calculator with a retro-inspired UI featuring a custom wi
 - **Web Version**: Interactive browser-based calculator (HTML/CSS/JS)
 - **Python Version**: Command-line calculator with additional power operator (**)
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Modern web browser (Chrome, Firefox, Safari, Edge)
-- Python 3.x (for Python version)
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Anjila-26/Pomodoro-Timer.git
-   cd day1
-   ```
-
-2. **Run Web Version**
-   - Simply open `index.html` in your web browser
-   - Or use a local server:
-     ```bash
-     # Python 3
-     python -m http.server 8000
-     
-     # Then open http://localhost:8000
-     ```
-
-3. **Run Python Version**
-   ```bash
-   python calculator.py
-   ```
 
 ## 📂 Project Structure
 
@@ -163,35 +135,4 @@ case '/':
 - **Vanilla JavaScript**: DOM manipulation, Event handling, Calculator logic
 - **Python**: CLI alternative implementation
 
-## 🔮 Future Enhancements
-
-- [ ] Add decimal point support
-- [ ] Implement backspace/delete functionality
-- [ ] Add memory functions (M+, M-, MR, MC)
-- [ ] Include scientific calculator mode
-- [ ] Add calculation history
-- [ ] Implement themes (light/dark mode)
-- [ ] Add parentheses support for complex expressions
-- [ ] Store calculation history in localStorage
-
-## 🐛 Known Issues
-
-- Division operator shows `/` but internally uses `×` for multiplication display
-- No decimal point functionality currently implemented
-- Expression display shows partial expressions during chained calculations
-
-## 📝 Learning Outcomes
-
-This project helped practice:
-- Event-driven programming in JavaScript
-- State management in vanilla JS
-- CSS Grid and Flexbox layouts
-- Responsive design principles
-- Error handling and edge cases
-- Keyboard event handling
-- Creating custom UI components
-
-
----
-
-**Day 1 of 30** | *Built with 💖 and ☕*
+ ☕*
